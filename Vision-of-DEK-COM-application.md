@@ -6,9 +6,9 @@ Nowadays, one of the serious problems in Thailand is unemployment issues for new
 
 * Users can create an account and login.
 * Users can create his/her own portfolio.
-** DEK COM website has a built-in portfolio template.
-** Users can post files in a portfolio and allow other users to download it.
-** Users can upload some pictures into the portfolio.
+* DEK COM website has a built-in portfolio template.
+* Users can post files in a portfolio and allow other users to download it.
+* Users can upload some pictures into the portfolio.
 * Have filters to help web visitors or other users to find a specific type of profile.
 * Users can  create, read, update, delete an article or question in a forum page.
 * Users can like the article or question in a forum page.
