@@ -1,6 +1,6 @@
 # Welcome to the DEK-COM wiki!
 
-* [[Vision Statement]]
+* [[Vision of DEK COM application]]
 * [[Requirements]]
 
 iterations
