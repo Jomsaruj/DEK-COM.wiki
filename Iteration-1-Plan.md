@@ -11,9 +11,12 @@ In the first iteration, our goal is to create a working web application that use
 
 ## Evaluation Criteria
 
-* 
-
-
+* Sign up page show a list of information text fields that visitor can fill in the blank.
+* Show warning if username and password is duplicated.
+* Information are saved.
+* Sign in page show username and password field.
+* Web application redirect to the page that display user's information after login.
+* Web application not redirect to the page that display user's information if password is wrong.
 
 ## Retrospective and TA Suggestions
 
