@@ -1,4 +1,4 @@
-# Welcome to the DEK-COM wiki!
+## Welcome to the DEK-COM wiki!
 
 * [[Vision of DEK COM application]]
 * [[Requirements]]
