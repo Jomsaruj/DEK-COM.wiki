@@ -17,3 +17,6 @@ Nowadays, one of the serious problems in Thailand is unemployment issues for new
 * Users will receive a notification when someone likes or opens an issue in their post.
 * There is a DEK COM coin reward, for those who received the like on his/her article. This will make his/her portfolio more attractive.
 * Companies can post a job opportunity on the job opportunity page.
+
+## Additional Detail
+
