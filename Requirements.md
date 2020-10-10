@@ -5,3 +5,5 @@
 * User receive DEK-COM coin as a reward for a productive post.(indicate by number of like on the post)
 * Web visitor and user can view and browse a post in online forum page. 
 
+#### Note: What is the difference between “User” and “Web visitor”? A user is the member of the website who creates the account and login. A web visitor is someone else who visits a website without login.
+
