@@ -3,5 +3,5 @@
 * User can post some articles or questions in the online forum page and also can answer or comment on any post.
 * User can post a job description in job opportunities page.
 * User receive DEK-COM coin as a reward for a productive post.(indicate by number of like on the post)
-* Visitor and User can view and browse a post in online forum page. 
+* Visitor and user can view and browse a post in online forum page. 
 
