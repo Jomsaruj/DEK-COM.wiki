@@ -8,7 +8,6 @@ Nowadays, one of the serious problems in Thailand is unemployment issues for new
 * Users can create his/her own portfolio.
 * DEK COM website has a built-in portfolio template.
 * Users can post files in a portfolio and allow other users to download it.
-* Users can upload some pictures into the portfolio.
 * Have filters to help web visitors or other users to find a specific type of profile.
 * Users can  create, read, update, delete an article or question in a forum page.
 * Users can like the article or question in a forum page.
@@ -20,7 +19,19 @@ Nowadays, one of the serious problems in Thailand is unemployment issues for new
 
 #### Note: What is the difference between “User” and “Web visitor”?  A user is the member of the website who creates the account and login. A web visitor is someone else who visits a website without login.
 
-## Additional Detail
+## Intended users
+
+* Students with IT professions such as Software Engineering students, Computer Engineering students, Computer Sciences students, Graphic Design students.
+* Companies that are looking for skillful and low wages part time employees.
+
+## Benefits
+
+* Users have an opportunity to deploy their works on their own portfolio no matter how professional or unprofessional it is. (beginner’s works are acceptable.)
+* Users can exchange knowledge by posting or answering questions and articles in the online forum page.
+* Users may have an opportunity to earn some money while they’re studying.
+* Decrease unemployment issue for new graduated students, which now become a serious problem in Thailand.
+
+
 
 
 
