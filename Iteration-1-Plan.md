@@ -21,6 +21,9 @@ In the first iteration, our goal is to create a working web application that use
 
 ## Retrospective and TA Suggestions
 
-to be added
+#### Iteration1 - Retrospective
+
+
+
 
 #### Note: What is the difference between “User” and “Web visitor”? A user is the member of the website who creates the account and login. A web visitor is someone else who visits a website without login.
