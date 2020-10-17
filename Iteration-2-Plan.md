@@ -19,6 +19,6 @@ First of all, you can view Iteration1 Burndown Chart at [Iteration1](https://git
 
 ## Retrospective and TA Suggestions
 
+#### Burndown Chart for Iteration2
 
 
-#### Note: What is the difference between “User” and “Web visitor”? A user is the member of the website who creates the account and login. A web visitor is someone else who visits a website without login.
