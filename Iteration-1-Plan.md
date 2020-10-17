@@ -27,6 +27,7 @@ Originally, Iteration1 must be done within 11 October 2020. Unfortunately, team 
 
 #### Burn down chart for Iteration1
 <img width="598" alt="Iteration1" src="https://user-images.githubusercontent.com/59832457/96337124-d0e5b100-10ae-11eb-87b6-5d42c56efa1e.png">
+
 * [Burn Down chart for Iteration1](https://docs.google.com/spreadsheets/d/1MzRRoq3OQPAqDPmdPtQFw2gxNoBj35gD7GKzPJk8MCE/edit?usp=sharing)
 
 
