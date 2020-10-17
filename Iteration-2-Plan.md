@@ -4,11 +4,18 @@ First of all, you can view Iteration1 Burndown Chart at [Iteration1](https://git
  
 ## Features
 
-
+* Portfolio or profile page that allow user to add personal information.
+* Portfolio or profile page that allow user to upload images or files to their owned account.
+* Validation check system that assign initial status to uploaded files as "pending".
 
 ## Evaluation Criteria
 
-
+* Users can customize their profile information such as biography and expertise.
+* Users can upload profile photos and other images.
+* Users can upload some files.
+* User can write something about himself or a short description.
+* Files that uploaded by user are in pending status and wait for developer team to approve before publish.
+* User able to customize their profile only after login to the website.
 
 ## Retrospective and TA Suggestions
 
