@@ -21,8 +21,9 @@ In the first iteration, our goal is to create a working web application that use
 
 ## Retrospective and TA Suggestions
 
-#### Iteration1 - Retrospective
+#### Iteration1 - Retrospective(17 October 2020)
 
+Originally, Iteration1 must be done within 11 October 2020. Unfortunately, team can't finish everything on time. For that reason, duration time of Iteration1 shifted to 4 October 2020 until 19 October 2020(One week lated). From now on, every Iteration also have to postpone for 1 week. Here is a roughly burn down chart for Iteration1. For Iteration2, burn down chart is going to be more precious and systematic.
 
 
 
