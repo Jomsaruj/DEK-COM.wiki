@@ -12,11 +12,6 @@ First of all, you can view Iteration1 Burn Down chart at [Iteration1](https://gi
 
 ## Retrospective and TA Suggestions
 
-#### Iteration1 - Retrospective(17 October 2020)
-
-
-
-#### Burn down chart for Iteration1
 
 
 
