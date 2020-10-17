@@ -1,6 +1,6 @@
 ## Iteration goal
 
-First of all, now you can view Iteration1 Burn Down chart at [[Iteration1 Burn Down chart]]. In the second iteration, our goal is to create a working web application that user can 
+First of all, now you can view Iteration1 Burn Down chart at [Iteration1 Burn Down chart](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-1-Plan). In the second iteration, our goal is to create a working web application that user can 
 
 ## Features
 
