@@ -19,6 +19,6 @@ First of all, you can view Iteration1 Burndown Chart at [Iteration1](https://git
 
 ## Retrospective and TA Suggestions
 
-#### Burndown Chart for Iteration2
+#### Burndown Chart for Iteration2(last updated 18 October 2020)
 
 
