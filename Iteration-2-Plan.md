@@ -1,6 +1,6 @@
 ## Iteration goal
 
-First of all, you can view Iteration1 Burndown Chart at [Iteration1](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-1-Plan) (at the bottom of the page). In the second iteration, our goal is to create a working web application that user can create their own portfolio and customize their profile by upload some photos and files. Since the application allows users to upload materials such as files and photos. This may be risky if the user uploads illegal material or a malware that could attack the web application. Therefore, our team designs to add new features which is the upload status system. All materials that are uploaded by users will be on pending status and wait for the developer team to approve before published.
+First of all, you can view Iteration1 Burndown Chart at [Iteration1](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-1-Plan) (at the bottom of the page). In the second Iteration, our goal is to create a working web application that user can create their own portfolio and customize their profile by upload some photos and files. Since the application allows users to upload materials such as files and photos. This may be risky if the user uploads illegal material or a malware that could attack the web application. Therefore, our team designs to add new features which is the upload status system. All materials that are uploaded by users will be on pending status and wait for the developer team to approve before published.
  
 ## Features
 
