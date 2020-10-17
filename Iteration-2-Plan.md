@@ -4,8 +4,8 @@ First of all, you can view Iteration1 Burndown Chart at [Iteration1](https://git
  
 ## Features
 
-* Portfolio or profile page that allow user to add personal information.
-* Portfolio or profile page that allow user to upload images or files to their owned account.
+* Portfolio(profile) page that allow user to add personal information.
+* Portfolio(profile) page that allow user to upload images or files to their owned account.
 * Validation check system that assign initial status to uploaded files as "pending".
 
 ## Evaluation Criteria
