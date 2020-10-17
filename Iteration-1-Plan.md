@@ -25,6 +25,9 @@ In the first iteration, our goal is to create a working web application that use
 
 Originally, Iteration1 must be done within 11 October 2020. Unfortunately, team can't finish everything on time. For that reason, duration time of Iteration1 shifted to 4 October 2020 until 19 October 2020(One week lated). From now on, every Iteration also have to postpone for 1 week. Here is a roughly burn down chart for Iteration1. For Iteration2, burn down chart is going to be more precious and systematic.
 
+#### Burn down chart for Iteration1
+* [Burn Down chart for Iteration1](https://docs.google.com/spreadsheets/d/1MzRRoq3OQPAqDPmdPtQFw2gxNoBj35gD7GKzPJk8MCE/edit?usp=sharing)
+
 
 
 #### Note: What is the difference between “User” and “Web visitor”? A user is the member of the website who creates the account and login. A web visitor is someone else who visits a website without login.
