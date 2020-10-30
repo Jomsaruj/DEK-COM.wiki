@@ -13,7 +13,7 @@ First of all, you can view Iteration2 Burndown Chart at [Iteration2](https://git
 ## Retrospective and TA Suggestions
 
 #### Iteration2 - Retrospective
-To be add
+To Be Added
 
 #### Burndown Chart for Iteration3(last updated 30 October 2020)
 
