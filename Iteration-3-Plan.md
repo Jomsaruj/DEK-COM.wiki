@@ -4,9 +4,9 @@ First of all, you can view Iteration2 Burndown Chart at [Iteration2](https://git
  
 ## Features
 * Online forum or blog page that user can create a post.
-* Like and Comment
-* DEK-COM coin
-* Profile editer
+* Like and comment feature that allow user to response to the particular post. 
+* DEK-COM coin that represent a reward for the post that receive a like from other user.
+* Profile editor that allow user to update or delete his/her profile components.
 * [Requirement for iteration3](https://docs.google.com/document/d/11FGaAPsmS7COd65O0NkeWLSHTWOUUztjaHxPw9P1yDI/edit?usp=sharing)
 
 ## Evaluation Criteria
