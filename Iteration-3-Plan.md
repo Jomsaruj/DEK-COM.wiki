@@ -28,3 +28,5 @@ To Be Added
 <img width="592" alt="iteration3" src="https://user-images.githubusercontent.com/59832457/97668249-23ae6800-1ab4-11eb-8959-a08276fba51a.png">
 
 * [Burndown Chart for Iteration3](https://docs.google.com/spreadsheets/d/10wL6lymVmVhvl3zvJl2cDgEBZSvy5yV3gGY-5KGHaEk/edit?usp=sharing)
+
+#### Note: What is the difference between “User” and “Web visitor”? A user is the member of the website who creates the account and login. A web visitor is someone else who visits a website without login.
