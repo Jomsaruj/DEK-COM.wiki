@@ -15,7 +15,7 @@ First of all, you can view Iteration2 Burndown Chart at [Iteration2](https://git
 #### Iteration2 - Retrospective
 To be add
 
-#### Burndown Chart for Iteration2(last updated 30 October 2020)
+#### Burndown Chart for Iteration3(last updated 30 October 2020)
 
 <img width="592" alt="iteration3" src="https://user-images.githubusercontent.com/59832457/97668249-23ae6800-1ab4-11eb-8959-a08276fba51a.png">
 
