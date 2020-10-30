@@ -20,7 +20,7 @@ First of all, you can view Iteration1 Burndown Chart at [Iteration1](https://git
 ## Retrospective and TA Suggestions
 
 #### Iteration2 - Retrospective
-To Be Add
+Originally, Iteration2 must be done within 26 October 2020. Unfortunately, team can't finish everything on time(lots of Homework). For that reason, duration time of Iteration2 shifted to  19 October 2020 until 29 October 2020. Here is a roughly burn down chart for Iteration2.
 
 #### Burndown Chart for Iteration2(last updated 30 October 2020)
 
