@@ -3,8 +3,11 @@
 First of all, you can view Iteration2 Burndown Chart at [Iteration2](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-2-Plan) (at the bottom of the page). In the third Iteration, our goal is to create a working web application that user can create a post and response to it. User can like and comment to his/her own post or other user's post. In this iteration, we are going to introduce new model. Which is DEK-COM coin. User will receive DEK-COM coin if his/her post receive a like from other user. Finally, user can edit their profile components such as profile image, biography, profession, username and password.
  
 ## Features
-
-
+* Online forum or Blog
+* Like and Comment
+* DEK-COM coin
+* Edit profile
+* [Requirement for iteration3](https://docs.google.com/document/d/11FGaAPsmS7COd65O0NkeWLSHTWOUUztjaHxPw9P1yDI/edit?usp=sharing)
 
 ## Evaluation Criteria
 
