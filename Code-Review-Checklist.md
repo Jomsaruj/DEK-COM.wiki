@@ -14,8 +14,8 @@ The following attributes should be verified during a code review:
 ### Clarity and Maintainability
 ***
 #### Coding style
-* Run Flake 8 and take the advice.
-* Docstring
+* Always run Flake 8 and modify the code.
+* Doc string always contain information of Method description, 
 * comment
 * explanatory variable
 * not complex
