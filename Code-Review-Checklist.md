@@ -19,7 +19,7 @@ The following attributes should be verified during a code review:
 * Well commented and documented so other programmers able to maintain the code.
 * Write communicate code by introduce explanatory variable.
 * Always run Flake 8 and modify the code.
-* Refractor the code to make the code clearer.
+* Refactor the code to make the code clearer.
 ### Modularity
 ***
 #### Directory management
