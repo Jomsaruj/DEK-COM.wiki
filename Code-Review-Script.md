@@ -8,5 +8,6 @@
 * Assign a unique version number to the work product for example, `release-v2.0`.
 
 ### Exit Criteria
-* All defects is fixed
-* Code is readable and easy to understand
+* All defects is fixed.
+* Files and directories are well organized.
+* Code is readable and easy to understand.
