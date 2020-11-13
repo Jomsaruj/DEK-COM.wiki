@@ -2,4 +2,7 @@
 **Summary:** In code reviews meeting, team will reviewing a work product and fixing any defects that are found.
 
 ### Entry Criteria
-* Team member require to review code before the meeting.
+* Team member require to review code individually before the meeting.
+* Code review checklist must be created.
+* Code review script must be created.
+* Assign a unique version number to the work product for example, `release-v2.0`.
