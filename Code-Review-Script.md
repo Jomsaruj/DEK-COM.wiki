@@ -14,10 +14,12 @@
 * Each inspector review code line by line only 20-30 minute then take a break.
 * Open an issue for each defect founded.
 
-NOTE: do not fix defects while you are reviewing the code, left it as an open issue and fix it later.
+NOTE: Do not repair defect while you are reviewing the code, left it as an open issue and fix it later.
 
 #### follow up
-* 
+* Team repair defect and close the issue.
+* Team verify that defect were repaired. 
+* Approves the work product.
 
 ### Exit Criteria
 * All defect is fixed.
