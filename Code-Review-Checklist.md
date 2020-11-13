@@ -8,6 +8,9 @@ The following attributes should be verified during a code review:
 ### Project structure
 ***
 #### File location management
+* ไฟล์ รูปโปรไฟล์
+* ไฟล์ .html
+* ไฟล์ css
 ### Clarity and Maintainability
 
 ### Modularity
