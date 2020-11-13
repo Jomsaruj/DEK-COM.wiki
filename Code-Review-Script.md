@@ -1,4 +1,7 @@
-| name      | script |
+| Name      | Script |
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Purpose     | Title       |
+| Summary   | Text        |
+| Entry Criteria   | Text        |
+| Basic Course of Events   | Text        |
+| Exit Criteria   | Text        |
