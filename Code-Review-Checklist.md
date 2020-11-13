@@ -14,12 +14,12 @@ The following attributes should be verified during a code review:
 ### Clarity and Maintainability
 ***
 #### Coding style
+* Write clear and easy to understand code with no complex coding style.
+* Docstring always contain information about method description, parameter(s) and return value.
+* Well commented and documented so other programmers able to maintain the code.
+* Write communicate code by introduce explanatory variable.
 * Always run Flake 8 and modify the code.
-* Docstrings always contain information about Method description, Parameter and returning value.
-* comment
-* explanatory variable
-* not complex
-* refractor
+* Refractor the code to make the code clearer.
 ### Modularity
 ***
 #### Directory management
