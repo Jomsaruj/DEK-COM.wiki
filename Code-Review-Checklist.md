@@ -6,11 +6,10 @@ The following attributes should be verified during a code review:
 * Always delete unnecessary merged branch. 
 ***
 ### Project structure
-***
 #### File location management
+***
 ### Clarity and Maintainability
-***
+
 ### Modularity
-***
+
 ### Reliability and Robustness
-***
