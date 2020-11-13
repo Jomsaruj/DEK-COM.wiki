@@ -25,8 +25,9 @@ The following attributes should be verified during a code review:
 ### Modularity
 ***
 #### Directory management
-- [ ] Separate test files into 
-- [ ] Separate model files into 
+- [ ] Separate each part of `test.py` into individual test file.
+- [ ] Separate each part of `models.py` into individual models file.
+
 ### Reliability and Robustness
 ***
 #### Unit testing requirement
