@@ -14,8 +14,8 @@ The following attributes should be verified during a code review:
 ### Clarity and Maintainability
 ***
 #### Coding style
-* flake 8
-* Doc string
+* Run Flake 8 and take the advice.
+* Docstring
 * comment
 * explanatory variable
 * not complex
