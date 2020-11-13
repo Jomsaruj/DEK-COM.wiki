@@ -2,5 +2,4 @@
 **Summary:** In code reviews meeting, team will reviewing a work product and fixing any defects that are found.
 
 ### Entry Criteria
-***
 * Team member require to review code before the meeting.
