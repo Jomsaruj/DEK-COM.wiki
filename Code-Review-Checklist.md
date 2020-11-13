@@ -35,8 +35,8 @@ The following attributes should be verified during a code review:
 ### Reliability and Robustness
 ***
 #### Unit testing requirement
-- [ ] Unit test is readable
-- [ ] 
-- [ ]
-- [ ]
+- [ ] Unit test is readable.
+- [ ] Always test edge case and extreme value.
+- [ ] Implement Continuous Integration.
+
 
