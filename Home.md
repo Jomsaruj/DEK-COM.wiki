@@ -7,5 +7,5 @@ iterations
 * [[Iteration 1 Plan]]
 * [[Iteration 2 Plan]]
 * [[Iteration 3 Plan]]
-* [[Code review checklist]]
+* [[Code Review Checklist]]
 * [[Iteration 3 Plan]]
