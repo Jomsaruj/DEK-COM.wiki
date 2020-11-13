@@ -2,15 +2,16 @@ The following attributes should be verified during a code review:
 ### Repository
 ***
 #### Branch management
-- [x] Anything in the `master` branch is deployable.
-* The latest version of application always merge into `develop` branch before `master` branch.
-* Always delete unnecessary merged branch. 
+- [ ] Anything in the `master` branch is deployable.
+- [ ] The latest version of application always merge into `develop` branch before `master` branch.
+- [ ] Always delete unnecessary merged branch. 
+
 ### Project structure
 ***
 #### File location management
-* All images file 
-* ไฟล์ .html
-* ไฟล์ css
+- [ ] All image files located in `media` directory.
+- [ ] All HTML files located in `templates` directory.
+- [ ] All CSS files located in `static` directory.
 ### Clarity and Maintainability
 ***
 #### Coding style
