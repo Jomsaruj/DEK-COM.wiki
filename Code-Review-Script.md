@@ -9,10 +9,15 @@
 
 ### Basic Course of Events
 #### code review procedure
-* The moderator post `Code review checklist` then  each inspector reads the work product and identifies any defects
+* The moderator post `Code review checklist` then  each inspector reads the work product and identifies any defects.
 * The moderator make sure that inspector well prepared.
 * Each inspector review code line by line only 20-30 minute then take a break.
 * Open an issue for each defect founded.
+
+NOTE: do not fix defects while you are reviewing the code, left it as an open issue and fix it later.
+
+#### follow up
+* 
 
 ### Exit Criteria
 * All defect is fixed.
