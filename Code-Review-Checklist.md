@@ -24,8 +24,8 @@ The following attributes should be verified during a code review:
 ### Modularity
 ***
 #### Directory management
-* test
-* model
+- [ ] Separate test files into 
+- [ ] Separate model files into 
 ### Reliability and Robustness
 ***
 #### Unit testing requirement
