@@ -5,7 +5,11 @@ The following attributes should be verified during a code review:
 * Anything in the `master` branch is deployable.
 * The latest version of application always merge into `develop` branch before `master` branch.
 * Always delete unnecessary merged branch. 
-#### Project structure
-#### Clarity and Maintainability
-#### Modularity
-#### Reliability and Robustness
+### Project structure
+***
+### Clarity and Maintainability
+***
+### Modularity
+***
+### Reliability and Robustness
+***
