@@ -10,8 +10,8 @@ The following attributes should be verified during a code review:
 ***
 #### File location management
 - [ ] All image files located in `media` directory.
-- [ ] All HTML files located in `templates` directory.
-- [ ] All CSS files located in `static` directory.
+- [ ] All `HTML` files located in `templates` directory.
+- [ ] All `CSS` files located in `static` directory.
 ### Clarity and Maintainability
 ***
 #### Coding style
