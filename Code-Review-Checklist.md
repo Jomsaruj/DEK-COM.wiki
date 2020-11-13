@@ -7,24 +7,24 @@ The following attributes should be verified during a code review:
 * Always delete unnecessary merged branch. 
 ### Project structure
 ***
-* #### File location management
-    * ไฟล์ รูปโปรไฟล์
-    * ไฟล์ .html
-    * ไฟล์ css
+#### File location management
+* ไฟล์ รูปโปรไฟล์
+* ไฟล์ .html
+* ไฟล์ css
 ### Clarity and Maintainability
 ***
-* #### Coding style
-    * flake 8
-    * Doc string
-    * comment
-    * explanatory variable
-    * not complex
-    * refractor
+#### Coding style
+* flake 8
+* Doc string
+* comment
+* explanatory variable
+* not complex
+* refractor
 ### Modularity
 ***
-* #### Directory management
-    * test
-    * model
+#### Directory management
+* test
+* model
 ### Reliability and Robustness
 ***
-* #### Unit testing requirement
+#### Unit testing requirement
