@@ -12,7 +12,19 @@ The following attributes should be verified during a code review:
     * ไฟล์ .html
     * ไฟล์ css
 ### Clarity and Maintainability
-
+***
+* #### Coding style
+    * flake 8
+    * Doc string
+    * comment
+    * explanatory variable
+    * not complex
+    * refractor
 ### Modularity
-
+***
+* #### Directory management
+    * test
+    * model
 ### Reliability and Robustness
+***
+* #### Unit testing requirement
