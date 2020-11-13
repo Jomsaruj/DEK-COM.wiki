@@ -7,6 +7,12 @@
 * Code review script must be created.
 * Assign a unique version number to the work product for example, `release-v2.0`.
 
+### Basic Course of Events
+* asd
+* asdasd
+* asdasd
+* sadsad
+
 ### Exit Criteria
 * All defects is fixed.
 * Files and directories are well organized.
