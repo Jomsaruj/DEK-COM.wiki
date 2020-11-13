@@ -25,3 +25,4 @@
 * All defect is fixed.
 * Files and directories are well organized.
 * Code is readable and easy to understand.
+* Unit test is reliable.
