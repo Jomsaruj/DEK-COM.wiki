@@ -14,6 +14,6 @@
 * sadsad
 
 ### Exit Criteria
-* All defects is fixed.
+* All defect is fixed.
 * Files and directories are well organized.
 * Code is readable and easy to understand.
