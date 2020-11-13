@@ -8,4 +8,4 @@ iterations
 * [[Iteration 2 Plan]]
 * [[Iteration 3 Plan]]
 * [[Code Review Checklist]]
-* [[Iteration 3 Plan]]
+* [[Code Review Script]]
