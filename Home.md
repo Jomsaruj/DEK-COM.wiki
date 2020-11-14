@@ -2,7 +2,7 @@
 
 * [[Vision of DEK COM application]]
 * [[Requirements]]
-* [[Instruction for Installation Application]]
+* [Instruction for Installation Application](https://github.com/Jomsaruj/DEK-COM/wiki/Instruction-for-Install-Application)
 
 iterations
 * [[Iteration 1 Plan]]
