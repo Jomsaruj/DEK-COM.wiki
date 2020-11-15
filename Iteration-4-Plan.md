@@ -10,6 +10,11 @@ First of all, you can view Iteration3 Burndown Chart at [Iteration3](https://git
 * Post and user search box
 
 ## Evaluation Criteria
+* User can post a question and select the best answer.
+* User can create a poll and vote for it.
+* Job opportunities post can filter user candidate.
+* User can customize tags such as Python developer, Java developer.
+* Search box can search everything that related to keyword.
 
 
 ## Retrospective and TA Suggestions
