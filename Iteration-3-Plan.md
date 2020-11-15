@@ -23,7 +23,7 @@ First of all, you can view Iteration2 Burndown Chart at [Iteration2](https://git
 #### Iteration3 - Retrospective
 To Be Added
 
-#### Burndown Chart for Iteration3(last updated 8 November 2020)
+#### Burndown Chart for Iteration3(last updated 12 November 2020)
 
 <img width="593" alt="iter3" src="https://user-images.githubusercontent.com/59832457/99190273-330e0080-2798-11eb-98e7-d420fd208469.png">
 
