@@ -21,7 +21,7 @@ First of all, you can view Iteration2 Burndown Chart at [Iteration2](https://git
 ## Retrospective and TA Suggestions
 
 #### Iteration3 - Retrospective
-Most of the work in this iteration3 is finished on time, except validation check and user's personal information total 15 hours move to next iteration.
+Most of the works in this iteration3 is finished on time, except validation check and user's personal information total 15 hours move to next iteration.
 
 #### Burndown Chart for Iteration3(last updated 12 November 2020)
 
