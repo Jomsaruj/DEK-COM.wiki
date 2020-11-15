@@ -1,6 +1,6 @@
 ## Iteration goal
 
-First of all, you can view Iteration3 Burndown Chart at [Iteration3](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-3-Plan) (at the bottom of the page). In the fouth Iteration, our goal is to create a working web application that 
+First of all, you can view Iteration3 Burndown Chart at [Iteration3](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-3-Plan) (at the bottom of the page). In the fouth Iteration, our goal is to create a working web application that user can create some different types of post such as normal informative content post, Question, Poll and jobs opportunities. Each type of the post is going to have some unique features that suitable for objective of the post. 
  
 ## Features
 
