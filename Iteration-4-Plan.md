@@ -1,6 +1,6 @@
 ## Iteration goal
 
-First of all, you can view Iteration3 Burndown Chart at [Iteration3](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-3-Plan) (at the bottom of the page). In the fouth Iteration, our goal is to create a working web application that user can create some different types of post such as normal informative content post, Question, Poll and jobs opportunities. Each type of the post is going to have some unique features that suitable for objective of the post. 
+First of all, you can view Iteration3 Burndown Chart at [Iteration3](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-3-Plan) (at the bottom of the page). In the fouth Iteration, our goal is to create a working web application that user can create some different types of the post such as normal informative content post, Question, Poll and job opportunities. Each type of the post is going to have some unique features that are suitable for objective of the post. The job opportunities post can filter candidates by user's tags. Therefore, user needs to be able to customize their owned tags such as Python developer, Java developer, C developer and these tags can help job owned to making a decision. 
  
 ## Features
 
