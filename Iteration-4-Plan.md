@@ -24,7 +24,7 @@ To Be Added
 
 #### Burndown Chart for Iteration4(last updated 13 November 2020)
 
-<img width="593" alt="iter3" src="https://user-images.githubusercontent.com/59832457/99190273-330e0080-2798-11eb-98e7-d420fd208469.png">
+<img width="533" alt="iter4" src="https://user-images.githubusercontent.com/59832457/99192790-699f4780-27a7-11eb-976c-d1532d2a71f2.png">
 
 * [Burndown Chart for Iteration4](https://docs.google.com/spreadsheets/d/1zbukr4zhJrV6nMta4R89DdsXWy5nCxILLlzu582flWg/edit?usp=sharing)
 
