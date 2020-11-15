@@ -3,11 +3,11 @@
 First of all, you can view Iteration3 Burndown Chart at [Iteration3](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-3-Plan) (at the bottom of the page). In the fouth Iteration, our goal is to create a working web application that user can create some different types of the post such as normal informative content post, Question, Poll and job opportunities. Each type of the post is going to have some unique features that are suitable for objective of the post. The job opportunities post can filter candidates by user's tags. Therefore, user needs to be able to customize their owned tags such as Python developer, Java developer and these tags can help job owned to making a decision. 
  
 ## Features
-* Question post
-* Poll post
-* Job opportunities post
-* User's tags customization
-* Post and user search box
+* Post type: Question
+* Post type: Poll
+* Post type: job opportunities
+* User's tags customization such as Python developer, Java developer.
+* Post and user search box that can search everything related to keyword.
 
 ## Evaluation Criteria
 * User can post a question and select the best answer.
