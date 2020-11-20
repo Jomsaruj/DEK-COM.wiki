@@ -7,22 +7,17 @@
 
 ## Upgrade your Python pip to the latest version 
 
-On Linux/MacOS the commands are usually `python3` and `pip3`; on other systems just `python` and `pip`.
+The commands to upgrade Python pip for Linux and MacOS usually are `python3` and `pip3`, different from other operating system that are `python` and `pip`.
 
 * #### Windows
 ```
 	python -m pip install --upgrade pip
-	python -m pip --version
-	# Check consistency. This should be the same thing.
-	pip --version
 ```
 
 * #### Linux/MacOS
 ```
 	python3 -m pip install --upgrade pip
-	python3 -m pip --version
-	# Check consistency. This should be the same thing.
-	pip3 --version
+
 ```
 
 ## Install virtualenv
@@ -77,13 +72,23 @@ You can run Python apps in a virtual environment that contains a separate, stand
 ```
 	source venv/bin/activate
 ```
-### 5. Required software installation
+### 5. Install required software included in `requirements.txt`
 
 ```
 	pip install -r requirements.txt
 ```
+### 6. Renaming the configuration file
 
-### 6. Running migrations
+* #### Windows
+```
+	move sample.env .env
+```
+* #### Linux/MacOS
+```
+	mv sample.env .env
+```
+
+### 7. Running migrations
 * #### Windows
 ```
 	python manage.py migrate
@@ -92,8 +97,18 @@ You can run Python apps in a virtual environment that contains a separate, stand
 ```
 	python3 manage.py migrate
 ```
+### 8. Import data from file `users.json` to initiate initial user accounts.
 
-### 7. Run the server
+* #### Windows
+```
+	python manage.py loaddata users.json
+```
+* #### Linux/MacOS
+```
+	python3 manage.py loaddata users.json
+```
+
+### 9. Run the server
 * #### Windows
 
 ```
@@ -104,11 +119,11 @@ You can run Python apps in a virtual environment that contains a separate, stand
 ```
 	python3 manage.py runserver
 ```
-### 8. Go to http://127.0.0.1:8000/
+### 10. Go to http://127.0.0.1:8000/
 
-### 9. Try to create account and login to the DEK-COM page
+### 11. Try to create account and login to the DEK-COM page
 
-### 10. Deactivate 
+### 12. Deactivate 
 
 ```
 	deactivate
