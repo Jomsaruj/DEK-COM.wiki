@@ -1,5 +1,3 @@
-# Instructions How to Install and Run Locally
-
 Prerequisites(required)
 
 | Name   | Required version(s) |
