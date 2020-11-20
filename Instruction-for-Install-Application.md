@@ -66,7 +66,7 @@ You can run Python apps in a virtual environment that contains a separate, stand
 	virtualenv venv
 ```
 
-### 4. Activate virtualenc
+### 4. Activate virtualenv
 
 * #### Windows
 ```
