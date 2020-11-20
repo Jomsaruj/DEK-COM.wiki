@@ -110,4 +110,8 @@ You can run Python apps in a virtual environment that contains a separate, stand
 
 ### 9. try to create account and login to the DEK-COM page
 
-### 10. After you finish type command  ```deactivate``` to exit the virtualenv
+### 10. Deactivate 
+
+```
+	deactivate
+```
