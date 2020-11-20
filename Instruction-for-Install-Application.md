@@ -9,6 +9,8 @@
 
 > First of all, please verify that your Python pip is already upgrade to the latest version. The commands to upgrade Python pip for Linux and MacOS usually are `python3` and `pip3`, different from other operating system that are `python` and `pip`.
 
+Perform this command to upgrade Python pip
+
 * #### Windows
 ```
 	python -m pip install --upgrade pip
@@ -41,7 +43,9 @@ In order to create isolated lightweight Python environments, please install virt
 
 ### 1. Clone DEK-COM repository to your local machine
 
-   Open the terminal and follow the command below
+   > There are 2 ways to download the code to your local machine. You can either download the code as a ZIP file or open the terminal and follow the command below.
+
+Before perform commands below, please navigate to the directory that you want to store the code by using this command `cd <your target directory>`
 
 ```
 	git clone https://github.com/Jomsaruj/DEK-COM.git
@@ -51,7 +55,8 @@ In order to create isolated lightweight Python environments, please install virt
         cd DEK-COM
 ```
 
-### 3. Generate new virtual environment
+### 3. Create isolated lightweight Python environments
+
    * #### Windows
 ```
 	virtualenv env
@@ -73,13 +78,14 @@ In order to create isolated lightweight Python environments, please install virt
 ```
 	source venv/bin/activate
 ```
-### 5. Install required software included in `requirements.txt`
+### 5. Install all required software included in `requirements.txt`
 
 ```
 	pip install -r requirements.txt
 ```
-### 6. Renaming the configuration file
 
+### 6. Renaming the configuration file
+> There are `sample.env` file that contain sample configuration for env variables. Rename `sample.env` to `.env` before running migrations.
 * #### Windows
 ```
 	move sample.env .env
@@ -120,16 +126,15 @@ In order to create isolated lightweight Python environments, please install virt
 ```
 	python3 manage.py runserver
 ```
-### 10. Go to http://127.0.0.1:8000/
 
-### 11. Login to DEK-COM web application using initial account
+### 10. Login to DEK-COM web application using initial account
 | Account   | Username | Password|
 |----------|-------------|:----------:|
 | account 1 |  myusername | mypassword|
 | account 2 |  yourusername  | yourpassword  |
 
-### 12. Deactivate 
+### 11. Deactivate virtualenv
 
 ```
-	deactivate
+	(env)cmd> deactivate 
 ```
