@@ -17,14 +17,13 @@
 * #### Linux/MacOS
 ```
 	python3 -m pip install --upgrade pip
-
 ```
 
 ## Install virtualenv
 
 > You can run Python apps in a virtual environment that contains a separate, stand-alone copy of Python and all the Python add-ons that the application requires. You can read more information about virtualenv at [How to use virtualenv](https://cpske.github.io/ISP/django/virtualenv)
 
-In order to create isolated Python environments, please install virtualenv by perform this command.
+In order to create isolated lightweight Python environments, please install virtualenv by perform this command.
 
 * #### Windows
 
