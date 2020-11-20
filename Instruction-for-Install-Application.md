@@ -121,7 +121,11 @@ You can run Python apps in a virtual environment that contains a separate, stand
 ```
 ### 10. Go to http://127.0.0.1:8000/
 
-### 11. Try to create account and login to the DEK-COM page
+### 11. Login to DEK-COM web application using initial account
+| Account   | Username | Password|
+|----------|-------------|:----------:|
+| account 1 |  myusername | mypassword|
+| account 2 |  yourusername  | yourpassword  |
 
 ### 12. Deactivate 
 
