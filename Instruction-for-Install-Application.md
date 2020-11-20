@@ -5,7 +5,7 @@
 | Python |  3.7 or higher | 
 | Django |  3.1 or higher  |  
 
-## Upgrade your Python `pip` to be the latest version 
+## Upgrade your Python pip to the latest version 
 
 On Linux/MacOS the commands are usually `python3` and `pip3`; on other systems just `python` and `pip`.
 
