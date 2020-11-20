@@ -2,7 +2,7 @@
 
 | Name   | Required version(s) |
 |----------|:-------------:|
-| Python |  3.6 or higher | 
+| Python |  3.7 or higher | 
 | Django |  3.1 or higher  |  
 
 ## upgrade your pip to be the latest version 
