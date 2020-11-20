@@ -72,33 +72,20 @@ You can run Python apps in a virtual environment that contains a separate, stand
 ```
 	cd env
 	Scripts\activate
-```
-after you did this section you should see (env) in your terminal
-
-```
-	(env) C:\wine\DEK-COM\env>
+        cd..
 ```
 * #### Linux/MacOS
 
 ```
 	source venv/bin/activate
 ```
-### 5. Go out from the env directory
-
-```
-	(env) C:\wine\DEK-COM\env>cd..
-	
-	#we should see terminal like below
-
- 	(env) C:\wine\DEK-COM>
-```
-### 6. Install requirements for apllication
+### 5. Install requirements for application
 
 ```
 	pip install -r requiremets.txt
 ```
 
-### 7. Migrate the application
+### 6. Migrate the application
 * #### Windows
 ```
 	python manage.py migrate
@@ -108,14 +95,14 @@ after you did this section you should see (env) in your terminal
 	python3 manage.py migrate
 ```
 
-### 8. Run the server
+### 7. Run the server
 
 ```
 	python manage.py runserver
 ```
 
-### 9. Go to http://127.0.0.1:8000/
+### 8. Go to http://127.0.0.1:8000/
 
-### 10. try to create account and login to the DEK-COM page
+### 9. try to create account and login to the DEK-COM page
 
-### 11. After you finish type command  ```deactivate``` to exit the virtualenv
+### 10. After you finish type command  ```deactivate``` to exit the virtualenv
