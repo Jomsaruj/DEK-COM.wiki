@@ -1,6 +1,15 @@
-### Note that please upgrade your pip to be the latest version and install virtualenv in your machine!
+# Instructions How to Install and Run Locally
 
-upgrade your pip with this command
+Prerequisites(required)
+
+| Name   | Required version(s) |
+|----------|:-------------:|
+| Python |  3.8.3 or higher | 
+| Django |  3.1 or higher  |  
+
+Upgrade your pip to be the latest version and install virtualenv in your machine.
+
+#### upgrade your pip 
 
 window
 ```
@@ -12,24 +21,25 @@ window
 
 MacOs/ Linux
 ```
-	python3 -m pip install --upgrade pip3
+	python3 -m pip install --upgrade pip
 	python3 -m pip --version
 	# Check consistency. This should be the same thing.
-	pip3 --version
+	pip --version
 ```
 
-install virtualenv
+#### install virtualenv
 
-On Linux/MacOS the commands are usually python3 and pip3; on other systems just python and pip
+window
 
 ```
 	python -m pip install virtualenv
 ```
 
-Prerequisites
+MacOs/ Linux
 
-- Python 3.8.3 
-- Django 3.1
+```
+	python3 -m pip install virtualenv
+```
 
 #### Installation Steps
 
