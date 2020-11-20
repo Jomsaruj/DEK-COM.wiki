@@ -55,7 +55,7 @@ You can run Python apps in a virtual environment that contains a separate, stand
         cd DEK-COM
 ```
 
-### 3. Generate new virtual enviroment.
+### 3. generate new virtual enviroment
    * #### Windows
 ```
 	virtualenv env
@@ -82,7 +82,7 @@ You can run Python apps in a virtual environment that contains a separate, stand
 ### 5. Install requirements for application
 
 ```
-	pip install -r requiremets.txt
+	pip install -r requirements.txt
 ```
 
 ### 6. Migrate the application
@@ -96,11 +96,16 @@ You can run Python apps in a virtual environment that contains a separate, stand
 ```
 
 ### 7. Run the server
+* #### Windows
 
 ```
 	python manage.py runserver
 ```
+* #### Linux/MacOS
 
+```
+	python3 manage.py runserver
+```
 ### 8. Go to http://127.0.0.1:8000/
 
 ### 9. try to create account and login to the DEK-COM page
