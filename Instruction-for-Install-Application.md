@@ -1,13 +1,13 @@
-### Prerequisites(required)
+## Prerequisites(required)
 
 | Name   | Required version(s) |
 |----------|:-------------:|
 | Python |  3.8.3 or higher | 
 | Django |  3.1 or higher  |  
-***
-### upgrade your pip 
 
-window
+## upgrade your pip to be the latest version 
+
+* #### window
 ```
 	python -m pip install --upgrade pip
 	python -m pip --version
@@ -15,23 +15,23 @@ window
 	pip --version
 ```
 
-MacOs/ Linux
+* #### MacOS/ Linux
 ```
 	python3 -m pip install --upgrade pip
 	python3 -m pip --version
 	# Check consistency. This should be the same thing.
 	pip --version
 ```
-***
-### install virtualenv
 
-window
+## install virtualenv
+
+* #### window
 
 ```
 	python -m pip install virtualenv
 ```
 
-MacOs/ Linux
+* #### MacOS/ Linux
 
 ```
 	python3 -m pip install virtualenv
