@@ -70,9 +70,7 @@ You can run Python apps in a virtual environment that contains a separate, stand
 
 * #### Windows
 ```
-	cd env
-	Scripts\activate
-        cd..
+	env\Scripts\activate
 ```
 * #### Linux/MacOS
 
