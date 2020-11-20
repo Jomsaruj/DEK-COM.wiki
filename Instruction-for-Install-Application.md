@@ -127,7 +127,7 @@ Before perform commands below, please navigate to the directory that you want to
 	python3 manage.py runserver
 ```
 
-### 10. Login to DEK-COM web application using initial account
+### 10. Login to DEK-COM web application using demo account
 | Account   | Username | Password|
 |----------|-------------|:----------:|
 | account 1 |  myusername | mypassword|
