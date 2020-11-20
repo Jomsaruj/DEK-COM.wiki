@@ -4,7 +4,7 @@ Prerequisites(required)
 |----------|:-------------:|
 | Python |  3.8.3 or higher | 
 | Django |  3.1 or higher  |  
-
+***
 Upgrade your pip to be the latest version and install virtualenv in your machine.
 
 #### upgrade your pip 
