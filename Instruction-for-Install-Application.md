@@ -7,7 +7,7 @@
 
 ## Upgrade your Python pip to the latest version 
 
-The commands to upgrade Python pip for Linux and MacOS usually are `python3` and `pip3`, different from other operating system that are `python` and `pip`.
+> First of all, please verify your Python pip that it is already upgrade to the latest version. The commands to upgrade Python pip for Linux and MacOS usually are `python3` and `pip3`, different from other operating system that are `python` and `pip`.
 
 * #### Windows
 ```
