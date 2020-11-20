@@ -7,7 +7,7 @@
 
 ## Upgrade your Python pip to the latest version 
 
-> First of all, please verify your Python pip that it is already upgrade to the latest version. The commands to upgrade Python pip for Linux and MacOS usually are `python3` and `pip3`, different from other operating system that are `python` and `pip`.
+> First of all, please verify that your Python pip is already upgrade to the latest version. The commands to upgrade Python pip for Linux and MacOS usually are `python3` and `pip3`, different from other operating system that are `python` and `pip`.
 
 * #### Windows
 ```
@@ -22,7 +22,9 @@
 
 ## Install virtualenv
 
-You can run Python apps in a virtual environment that contains a separate, stand-alone copy of Python and all the Python add-ons that the application requires. You can read more information at [How to use virtualenv](https://cpske.github.io/ISP/django/virtualenv)
+> You can run Python apps in a virtual environment that contains a separate, stand-alone copy of Python and all the Python add-ons that the application requires. You can read more information about virtualenv at [How to use virtualenv](https://cpske.github.io/ISP/django/virtualenv)
+
+In order to create isolated Python environments, please install virtualenv by perform this command.
 
 * #### Windows
 
