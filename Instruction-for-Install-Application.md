@@ -136,5 +136,5 @@ Before perform commands below, please navigate to the directory that you want to
 ### 11. Deactivate virtualenv
 
 ```
-	(env)cmd> deactivate 
+        deactivate 
 ```
