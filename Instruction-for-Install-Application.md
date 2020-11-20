@@ -5,7 +5,7 @@
 | Python |  3.7 or higher | 
 | Django |  3.1 or higher  |  
 
-## upgrade your pip to be the latest version 
+## Upgrade your Python `pip` to be the latest version 
 
 On Linux/MacOS the commands are usually `python3` and `pip3`; on other systems just `python` and `pip`.
 
@@ -25,7 +25,7 @@ On Linux/MacOS the commands are usually `python3` and `pip3`; on other systems j
 	pip3 --version
 ```
 
-## install virtualenv
+## Install virtualenv
 
 You can run Python apps in a virtual environment that contains a separate, stand-alone copy of Python and all the Python add-ons that the application requires. You can read more information at [How to use virtualenv](https://cpske.github.io/ISP/django/virtualenv)
 
@@ -43,19 +43,19 @@ You can run Python apps in a virtual environment that contains a separate, stand
 
 ## Installation Steps
 
-### 1. Clone DEK-COM project to your local machine
+### 1. Clone DEK-COM repository to your local machine
 
    Open the terminal and follow the command below
 
 ```
 	git clone https://github.com/Jomsaruj/DEK-COM.git
 ```
-### 2. Go to the directory that you clone the project
+### 2. Navigate to the project directory
 ```
         cd DEK-COM
 ```
 
-### 3. generate new virtual enviroment
+### 3. Generate new virtual environment
    * #### Windows
 ```
 	virtualenv env
@@ -79,13 +79,13 @@ You can run Python apps in a virtual environment that contains a separate, stand
 ```
 	source venv/bin/activate
 ```
-### 5. Install requirements for application
+### 5. Required software installation
 
 ```
 	pip install -r requirements.txt
 ```
 
-### 6. Migrate the application
+### 6. Running migrations
 * #### Windows
 ```
 	python manage.py migrate
@@ -108,7 +108,7 @@ You can run Python apps in a virtual environment that contains a separate, stand
 ```
 ### 8. Go to http://127.0.0.1:8000/
 
-### 9. try to create account and login to the DEK-COM page
+### 9. Try to create account and login to the DEK-COM page
 
 ### 10. Deactivate 
 
