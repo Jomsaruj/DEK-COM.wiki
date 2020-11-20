@@ -1,12 +1,11 @@
-#### Prerequisites(required)
+### Prerequisites(required)
 
 | Name   | Required version(s) |
 |----------|:-------------:|
 | Python |  3.8.3 or higher | 
 | Django |  3.1 or higher  |  
 ***
-
-#### upgrade your pip 
+### upgrade your pip 
 
 window
 ```
@@ -24,7 +23,7 @@ MacOs/ Linux
 	pip --version
 ```
 ***
-#### install virtualenv
+### install virtualenv
 
 window
 
@@ -38,7 +37,7 @@ MacOs/ Linux
 	python3 -m pip install virtualenv
 ```
 ***
-#### Installation Steps
+### Installation Steps
 
 1. Clone DEK-COM project to your local machine
 
