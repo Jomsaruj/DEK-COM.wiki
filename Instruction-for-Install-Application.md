@@ -23,7 +23,7 @@ Perform this command to upgrade Python pip
 
 ## Install virtualenv
 
-> You can run Python apps in a virtual environment that contains a separate, stand-alone copy of Python and all the Python add-ons that the application requires. You can read more information about virtualenv at [How to use virtualenv](https://cpske.github.io/ISP/django/virtualenv)
+> You can run Python apps in a virtual environment that contains a separate, stand-alone copy of Python and all the Python add-ons that the application requires. You can read more information about virtualenv at [How to use virtualenv](https://cpske.github.io/ISP/django/virtualenv).
 
 In order to create isolated lightweight Python environments, please install virtualenv by perform this command.
 
@@ -128,6 +128,7 @@ Before perform commands below, please navigate to the directory that you want to
 ```
 
 ### 10. Login to DEK-COM web application using demo account
+
 | Account   | Username | Password|
 |----------|-------------|:----------:|
 | account 1 |  myusername | mypassword|
