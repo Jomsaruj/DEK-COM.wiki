@@ -21,7 +21,7 @@ First of all, you can view Iteration3 Burndown Chart at [Iteration3](https://git
 ## Retrospective and TA Suggestions
 
 #### Iteration4 - Retrospective
-To Be Added
+We don't have any homework assignment this week. Therefore, we can finished more task than usual this week(almost 30 hours of work done). We have been cancel 1 task, which is validation test. The reason is provided in closed issue number #21 
 
 #### Burndown Chart for Iteration4(last updated 13 November 2020)
 
