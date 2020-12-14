@@ -4,24 +4,24 @@ First of all, you can view Iteration4 BurnDown Chart at [Iteration4](https://git
  
 ## Features
 * Add more user's information
-* Reformat user's specialist session in profile page.
+* Reformat user's specialist session in profile page
 * Reformat user's top 5 earned coin session in profile page
 * Edit profile page
-* Search for user
+* Search for user feature
 
 ## Evaluation Criteria
 * All user information is automatically display in profile page.
 * Profile page show user specialist.
 * Profile page show user's top earned coin.
-* User can edit profile.
-* Search box can search for user
+* User can edit their profile.
+* Search box can search for user.
 
 ## Retrospective and TA Suggestions
 
 #### Iteration5 - Retrospective
 To be added
 
-#### Burndown Chart for Iteration4(last updated 14 December 2020)
+#### Burndown Chart for Iteration5(last updated 14 December 2020)
 
 
 
