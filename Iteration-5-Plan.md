@@ -23,7 +23,8 @@ To be added
 
 #### Burndown Chart for Iteration5(last updated 14 December 2020)
 
-<img width="589" alt="Untitled" src="https://user-images.githubusercontent.com/59832457/102048107-14d80680-3e11-11eb-865c-2b74e0ace048.png">
+<img width="589" alt="Untitled" src="https://user-images.githubusercontent.com/59832457/102048301-78faca80-3e11-11eb-8e12-cf357da9bc0d.png">
+
 
 * [Burndown Chart for Iteration5](https://docs.google.com/spreadsheets/d/1Cq-_BOmcDZFrXB0ElbrdHnxNT5qutHlDEVhT9UWQSlo/edit?usp=sharing)
 
