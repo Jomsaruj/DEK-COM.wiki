@@ -1,22 +1,30 @@
 ## Iteration goal
 
-First of all, you can view Iteration4 Burndown Chart at [Iteration4](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-4-Plan) (at the bottom of the page). In the fifth Iteration, our goal is to create a working web application  
+First of all, you can view Iteration4 BurnDown Chart at [Iteration4](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-4-Plan) (at the bottom of the page). In the fifth Iteration, our goal is to create a deployed web application with fully functional. All defects and bugs must be fixes. Functional testing, unit testing and code review must be perform by every team members.
  
 ## Features
-
+* Add more user's information
+* Reformat user's specialist session in profile page.
+* Reformat user's top 5 earned coin session in profile page
+* Edit profile page
+* Search for user
 
 ## Evaluation Criteria
-
+* All user information is automatically display in profile page.
+* Profile page show user specialist.
+* Profile page show user's top earned coin.
+* User can edit profile.
+* Search box can search for user
 
 ## Retrospective and TA Suggestions
 
-#### Iteration4 - Retrospective
+#### Iteration5 - Retrospective
 To be added
 
-#### Burndown Chart for Iteration4(last updated 22 November 2020)
+#### Burndown Chart for Iteration4(last updated 14 December 2020)
 
-<img width="528" alt="Untitled" src="https://user-images.githubusercontent.com/59832457/102018182-2f24cc80-3d9e-11eb-9da6-d4d3f58b7d8f.png">
 
-* [Burndown Chart for Iteration4](https://docs.google.com/spreadsheets/d/1zbukr4zhJrV6nMta4R89DdsXWy5nCxILLlzu582flWg/edit?usp=sharing)
+
+* [Burndown Chart for Iteration5](https://docs.google.com/spreadsheets/d/1Cq-_BOmcDZFrXB0ElbrdHnxNT5qutHlDEVhT9UWQSlo/edit?usp=sharing)
 
 #### Note: What is the difference between “User” and “Web visitor”? A user is the member of the website who creates the account and login. A web visitor is someone else who visits a website without login.
