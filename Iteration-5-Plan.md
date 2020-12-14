@@ -1,6 +1,6 @@
 ## Iteration goal
 
-First of all, you can view Iteration4 BurnDown Chart at [Iteration4](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-4-Plan) (at the bottom of the page). In the fifth Iteration, our goal is to create a deployed web application with fully functional. All defects, bugs and all issues  that have been opened by our friends must be fixes. Functional testing, unit testing and code review must be perform by every team members.
+First of all, you can view Iteration4 BurnDown Chart at [Iteration4](https://github.com/Jomsaruj/DEK-COM/wiki/Iteration-4-Plan) (at the bottom of the page). In the fifth Iteration, our goal is to create a deployed web application with fully functional. Defects, bugs and all issues   from Bugs hunting assignment must be fixes. Functional testing, unit testing and code review must be perform by every team members.
  
 ## Features
 * Add more user's information
