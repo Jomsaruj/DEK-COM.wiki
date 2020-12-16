@@ -19,9 +19,9 @@ First of all, you can view Iteration4 BurnDown Chart at [Iteration4](https://git
 ## Retrospective and TA Suggestions
 
 #### Iteration5 - Retrospective
-To be added
+This is the shortest and fastest iteration in the project. We have done all of the work and deploy web app to the cloud on time.
 
-#### Burndown Chart for Iteration5(last updated 14 December 2020)
+#### Burndown Chart for Iteration5(last updated 16 December 2020)
 
 <img width="589" alt="Untitled" src="https://user-images.githubusercontent.com/59832457/102048301-78faca80-3e11-11eb-8e12-cf357da9bc0d.png">
 
